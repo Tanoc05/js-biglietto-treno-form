@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Playwrite+NO:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sigmar&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="container">
+
+        <span class="container-title">CALCOLO COSTO BIGLIETTO</span>
+        
+        <form action="" class="container-input">
+            <div class="container-input-distanza">
+                <p>Distanza :</p>
+                <input type="text" placeholder="inserisci chilometri da percorrere..." id="input-distanza">
+            </div>
+            <div class="container-input-eta">
+                <p>Eta Passegero :</p>
+                <input type="text" placeholder="inserisci la tua eta..." id="input-eta">
+            </div>
+            <button id="button-calcola">calcola prezzo</button>
+        </form>
+
+        <span class="band"></span>
+
+        <div>
+            <h5 class="T-price"></h5>
+            <h1 class="prezzo-finale"></h1>
+        </div>
+
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
